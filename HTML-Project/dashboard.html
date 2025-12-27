@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learnify Dashboard</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f9;
+      color: #2c2c2c;
+    }
+
+    header {
+      background-color: #0f1c2e;
+      color: #fff;
+      padding: 20px 50px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    }
+    .logo-container img {
+      border-radius: 8px;
+      justify-content: space-between;
+    }
+
+    header h1 {
+      font-size: 26px;
+      font-weight: 600;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+ 
+    .description-box {
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      margin-bottom: 35px;
+    }
+
+    .description-box h2 {
+      font-size: 24px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .description-box p {
+      font-size: 16px;
+      color: #444;
+      line-height: 1.6;
+    }
+
+    .card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 36px 30px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  border-top: 4px solid #f4d160;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.14);
+}
+
+.card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  margin-bottom: 14px;
+  color: #1b263b;
+}
+
+.card p {
+  font-size: 15.5px;
+  color: #555;
+  line-height: 1.6;
+}
+
+    .links a{
+      color: #e0e1dd;
+      margin-left: 1050px;
+      transition: color 0.3s ease;
+    }
+    .links a:hover{
+      color: #f4d160;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo-container">
+    <img src="Learnify.jpg" alt="Logo" width="50" height="50">
+    </div>
+    <h1>Learnify Dashboard</h1>
+    <div class="links">
+          <a href="index.html"><svg class="w-[48px] h-[48px] text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+  <path fill-rule="evenodd" d="M11.293 3.293a1 1 0 0 1 1.414 0l6 6 2 2a1 1 0 0 1-1.414 1.414L19 12.414V19a2 2 0 0 1-2 2h-3a1 1 0 0 1-1-1v-3h-2v3a1 1 0 0 1-1 1H7a2 2 0 0 1-2-2v-6.586l-.293.293a1 1 0 0 1-1.414-1.414l2-2 6-6Z" clip-rule="evenodd"/>
+</svg>
+</a>
+        </div>
+  </header>
+  <div class="container">
+
+    <div class="description-box">
+      <h2>Dashboard Overview</h2>
+      <p>
+        Welcome to the Learnify Dashboard.  
+        This dashboard provides a clear and organized workspace for all your learning activities.  
+        You can upload your projects, review your submissions, submit assignments, and track your learning progress.  
+        Everything you need for your academic journey is available in one place.
+      </p>
+    </div>
+
+    <div class="card-container">
+
+      <div class="card" onclick="location.href='upload.html'">
+  <h3>Upload Project</h3>
+  <p>Upload your project files securely and quickly.</p>
+</div>
+
+
+      <div class="card" onclick="location.href='review.html'">
+        <h3>Review Submissions</h3>
+        <p>View, update, or check your previously submitted work.</p>
+      </div>
+
+      <div class="card" onclick="location.href='submit.html'">
+        <h3>Submit Assignment</h3>
+        <p>Turn in your assignments for faculty evaluation.</p>
+      </div>
+
+      <div class="card" onclick="location.href='progress.html'">
+        <h3>See Progress</h3>
+        <p>Monitor your learning progress, scores, and performance.</p>
+      </div>
+      
+    </div>
+
+  </div>
+   
+
+</body>
+</html>

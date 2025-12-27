@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Dashboard | FEDF-PS35</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:"Inter",sans-serif;
+    }
+
+    body{
+      background:#f4f6f9;
+      color:#2c2c2c;
+    }
+
+    header{
+      background:#0f1c2e;
+      color:white;
+      padding:18px 60px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      box-shadow:0 2px 10px rgba(0,0,0,.15);
+      position:sticky;
+      top:0;
+      z-index:100;
+    }
+
+    nav a{
+      color:#e0e1dd;
+      text-decoration:none;
+      margin-left:24px;
+      font-weight:500;
+      font-size:15px;
+      transition:.3s;
+    }
+
+    nav a:hover{
+      color:#f4d160;
+      transform:translateY(-2px);
+    }
+
+    .logo-container{
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+
+    .logo-container img{
+      width:50px;
+      height:50px;
+      border-radius:10px;
+    }
+
+    .hero{
+      padding:90px 10%;
+      background:linear-gradient(135deg,#1b263b,#2f3e5b,#415a77);
+      color:white;
+      text-align:center;
+    }
+
+    .hero h2{
+      font-family:"Playfair Display",serif;
+      font-size:44px;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      max-width:800px;
+      margin:0 auto;
+      font-size:18px;
+      line-height:1.7;
+      color:#dce3ec;
+    }
+
+    .features{
+      padding:80px 10%;
+      background:#fff;
+      text-align:center;
+    }
+
+    .features h2{
+      font-family:"Playfair Display",serif;
+      font-size:32px;
+      margin-bottom:40px;
+      color:#1b263b;
+    }
+
+    .feature-cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+      gap:35px;
+    }
+
+    .card{
+      background:white;
+      padding:35px 30px;
+      border-radius:16px;
+      box-shadow:0 10px 25px rgba(0,0,0,.12);
+      transition:.3s;
+      position:relative;
+    }
+
+    .card::before{
+      content:"";
+      position:absolute;
+      top:0;
+      left:0;
+      width:100%;
+      height:5px;
+      background:#f4c430;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card h3{
+      font-size:20px;
+      margin-bottom:12px;
+      color:#0f1c2e;
+    }
+
+    .card p{
+      font-size:15.5px;
+      color:#555;
+      line-height:1.6;
+    }
+
+    footer{
+      background:#0f1c2e;
+      color:#e0e1dd;
+      text-align:center;
+      padding:25px 0;
+      font-size:14px;
+      margin-top:70px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo-container">
+    <img src="Learnify.jpg" alt="Logo">
+    <marquee direction="right" scrollamount="5">
+      FEDF-PS35 Student Group Project Management Platform
+    </marquee>
+  </div>
+
+  <nav>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="projects.html">Projects</a>
+    <a href="tasks.html">Tasks</a>
+    <a href="progress.html">Progress</a>
+    <a href="submission.html">Submissions</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Welcome to Your Student Workspace</h2>
+  <p>
+    This platform helps you collaborate with your team, manage group projects,
+    complete assigned tasks, track progress, and submit your work efficiently.
+    Everything you need for successful project execution is available here.
+  </p>
+</section>
+
+<section class="features">
+  <h2>What You Can Do</h2>
+
+  <div class="feature-cards">
+
+    <div class="card">
+      <h3>Manage Projects</h3>
+      <p>
+        View assigned group projects, understand objectives,
+        and organize your work effectively.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Track Tasks</h3>
+      <p>
+        Monitor pending and completed tasks,
+        manage deadlines, and stay productive.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Monitor Progress</h3>
+      <p>
+        Track your contribution and overall project progress
+        through visual indicators.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Submit Work</h3>
+      <p>
+        Upload assignments and project files securely
+        and review submission status.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2025 FEDF-PS35 | Student Group Project Management Platform
+</footer>
+
+</body>
+</html>

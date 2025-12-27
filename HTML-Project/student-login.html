@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Login | FEDF-PS35</title>
+  <link rel="stylesheet" href="student-style.css">
+</head>
+
+<body>
+
+  <div class="login-container">
+    <div class="login-box">
+
+      <img src="Learnify.jpg" alt="FEDF-PS35 Logo" class="logo">
+      <h2>Student Login</h2>
+
+      <form id="studentLoginForm">
+
+        <div class="input-group">
+          <label for="student-id">Student ID</label>
+          <input type="text" id="student-id" placeholder="Enter your student ID" required>
+        </div>
+
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter your password" required>
+        </div>
+
+        <button type="submit" class="login-btn">Login</button>
+
+        <div class="links">
+          <a href="index.html">
+          </a>
+        </div>
+
+      </form>
+
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("studentLoginForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      const studentId = document.getElementById("student-id").value.trim();
+      const password = document.getElementById("password").value.trim();
+
+      if (studentId === "2500031775" && password === "2500031775.As") {
+        window.location.href = "index.html"; 
+        
+      } else {
+        alert("Invalid credentials! Please try again.");
+      }
+    });
+  </script>
+
+</body>
+</html>
